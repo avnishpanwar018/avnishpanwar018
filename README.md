@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hiie, I'm Avnish 👋
+
+🎓 CSE Student  
+💻 Developer  
+🚀 Building & Learning
 
 <!--
 **avnishpanwar018/avnishpanwar018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
